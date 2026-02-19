@@ -1,4 +1,4 @@
-package metodos;
+package Fag.metodos;
 
 public class Alunos {
 	private String nome;

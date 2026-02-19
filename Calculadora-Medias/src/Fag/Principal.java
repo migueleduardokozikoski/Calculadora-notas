@@ -1,29 +1,26 @@
 package Fag;
 
 import java.util.Scanner;
+import Fag.metodos.Alunos;
 
 public class Principal {
 	static Scanner scan = new Scanner(System.in);
 	
 	public static void main(String []args) {
-		LacosAlunos();
-	}
-	
-	public static void LacosAlunos() {
 		for(int i=1;i<=3;i++) {
-			PerguntasAlunos();
+			LacosAlunos();
 		}
 	}
-	
-	public static void PerguntasAlunos() {
+
+	public static void LacosAlunos() {
 		System.out.println("-------------------------");
 		System.out.println("Digite o nome do aluno:");
-		String Nome = scan.nextLine();
+		String nome = scan.nextLine();
 		System.out.println("Digite a primeira nota da prova 1");
-		int Nota1 = scan.nextInt();
+		int notaum = scan.nextInt();
 		System.out.println("Digite a segunda nota da prova 2");
-		int Nota2 = scan.nextInt();
+		int notadois = scan.nextInt();
 		System.out.println("Digite a terceira nota da prova 3");
-		int nota3 = scan.nextInt();
+		int notatres = scan.nextInt();
 	}
 }
